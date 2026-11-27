@@ -1,6 +1,6 @@
 # Installation et administration d’un serveur Debian 12
 
-**Auteur :** Junaid Saleem — BTS SIO, option SISR (1re année)  
+**Auteur :** Junaid Saleem - BTS SIO, option SISR (1re année)  
 **Contexte :** TP « Projet Canterlot » réalisé sur VMware Workstation.
 
 ## Objectif
@@ -148,4 +148,4 @@ chage -l <utilisateur>
 
 ## Auteur
 
-Junaid Saleem — [LinkedIn](https://linkedin.com/in/junaidsaleem-contact)
+Junaid Saleem - [LinkedIn](https://linkedin.com/in/junaidsaleem-contact)
